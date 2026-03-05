@@ -1,0 +1,21 @@
+# SecureMesh - Enterprise AI Security Orchestrator
+# Requirements
+#
+# SecureMesh is designed to run with Python 3.8+ standard library only.
+# All dependencies below are OPTIONAL and provide enhanced functionality.
+#
+# Install: pip install -r requirements.txt
+# Or run without installing anything: python securemesh.py --demo
+
+# --- Optional: Enhanced HTTP transport for MCP servers ---
+# requests>=2.28.0
+
+# --- Optional: Rich terminal output ---
+# rich>=13.0.0
+
+# --- Optional: YAML configuration support ---
+# pyyaml>=6.0
+
+# --- Optional: For connecting to real LLM providers ---
+# openai>=1.0.0
+# anthropic>=0.20.0

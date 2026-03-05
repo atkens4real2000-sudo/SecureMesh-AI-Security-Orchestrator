@@ -1,0 +1,5 @@
+securemesh_reports/
+__pycache__/
+*.pyc
+.env
+.DS_Store
